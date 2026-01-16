@@ -1,0 +1,111 @@
+{% extends "rooms/base.html" %}
+
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-5">
+    <div>
+        <h2 class="fw-bold text-dark mb-1">Building Overview</h2>
+        <p class="text-muted mb-0">Select a floor to manage classrooms</p>
+    </div>
+</div>
+
+<div class="row g-4">
+    <!-- Ground Floor Card -->
+    <div class="col-md-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-lg overflow-hidden hover-scale">
+            <div class="card-body p-0">
+                <div class="bg-gradient-success p-5 text-center text-white position-relative overflow-hidden">
+                    <div class="position-absolute top-0 start-0 w-100 h-100 bg-black opacity-10"></div>
+                    <i class="fas fa-building fa-3x mb-3 position-relative z-1"></i>
+                    <h4 class="fw-bold position-relative z-1">Ground Floor</h4>
+                </div>
+                <div class="p-4 text-center">
+                    <a href="{% url 'ground_floor' %}" class="btn btn-success rounded-pill px-4">
+                        Access <i class="fas fa-arrow-right ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- First Floor Card -->
+    <div class="col-md-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-lg overflow-hidden hover-scale">
+            <div class="card-body p-0">
+                <div class="bg-gradient-warning p-5 text-center text-white position-relative overflow-hidden">
+                    <div class="position-absolute top-0 start-0 w-100 h-100 bg-black opacity-10"></div>
+                    <i class="fas fa-layer-group fa-3x mb-3 position-relative z-1"></i>
+                    <h4 class="fw-bold position-relative z-1">1st Floor</h4>
+                </div>
+                <div class="p-4 text-center">
+                    <a href="{% url 'first_floor' %}" class="btn btn-warning text-white rounded-pill px-4">
+                        Access <i class="fas fa-arrow-right ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Second Floor Card -->
+    <div class="col-md-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-lg overflow-hidden hover-scale">
+            <div class="card-body p-0">
+                <div class="bg-gradient-danger p-5 text-center text-white position-relative overflow-hidden">
+                    <div class="position-absolute top-0 start-0 w-100 h-100 bg-black opacity-10"></div>
+                    <i class="fas fa-cubes fa-3x mb-3 position-relative z-1"></i>
+                    <h4 class="fw-bold position-relative z-1">2nd Floor</h4>
+                </div>
+                <div class="p-4 text-center">
+                    <a href="{% url 'second_floor' %}" class="btn btn-danger rounded-pill px-4">
+                        Access <i class="fas fa-arrow-right ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3rd Floor Card -->
+    <div class="col-md-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-lg overflow-hidden hover-scale">
+            <div class="card-body p-0">
+                <div class="bg-gradient-primary p-5 text-center text-white position-relative overflow-hidden">
+                    <div class="position-absolute top-0 start-0 w-100 h-100 bg-black opacity-10"></div>
+                    <i class="fas fa-layer-group fa-3x mb-3 position-relative z-1"></i>
+                    <h4 class="fw-bold position-relative z-1">3rd Floor</h4>
+                </div>
+                <div class="p-4 text-center">
+                    <a href="{% url 'third_floor' %}" class="btn btn-primary rounded-pill px-4">
+                        Access <i class="fas fa-arrow-right ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .bg-gradient-success {
+        background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    }
+
+    .bg-gradient-warning {
+        background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+    }
+
+    .bg-gradient-danger {
+        background: linear-gradient(135deg, #ef4444 0%, #b91c1c 100%);
+    }
+
+    .bg-gradient-primary {
+        background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+    }
+
+    .hover-scale {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .hover-scale:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175) !important;
+    }
+</style>
+{% endblock %}
